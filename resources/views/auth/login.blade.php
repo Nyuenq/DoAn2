@@ -48,7 +48,7 @@
                     <label for="email">Email</label>
                     <div class="input-wrapper">
                         {{-- value="{{ old('email') }}" PENTING agar email tidak hilang saat refresh --}}
-                        <input type="email" id="email" name="email" placeholder="Masukkan email Anda"
+                        <input type="email" id="email" name="email" placeholder="Nhập email của bạn"
                                value="{{ old('email') }}" required autofocus>
                         <i class="fas fa-envelope"></i>
                     </div>
@@ -61,7 +61,7 @@
                 <div class="input-group">
                     <label for="password">Password</label>
                     <div class="input-wrapper">
-                        <input type="password" id="password" name="password" placeholder="Masukkan password Anda" required>
+                        <input type="password" id="password" name="password" placeholder="Nhập mật khẩu của bạn" required>
                         <i class="fas fa-lock"></i>
                     </div>
                 </div>
